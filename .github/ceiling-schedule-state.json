@@ -1,7 +1,7 @@
 {
-  "last_published_date": "2026-11-30",
-  "last_published_slug": "occupied-home-renovation-phasing-pune",
-  "last_published_path": "guides/occupied-home-renovation-phasing-pune/",
+  "last_published_date": "2026-12-02",
+  "last_published_slug": "commercial-interior-coordination-checklist-pune",
+  "last_published_path": "guides/commercial-interior-coordination-checklist-pune/",
   "last_processing_result": "published",
   "published_posts": [
     {
@@ -566,6 +566,18 @@
       "scheduled_date": "2026-11-30",
       "actual_published_date": "2026-11-30",
       "actual_published_at": "2026-11-30T19:58:09+05:30",
+      "last_processing_result": "published"
+    },
+    {
+      "content_id": "commercial-interior-coordination-checklist-pune",
+      "slug": "commercial-interior-coordination-checklist-pune",
+      "title": "Commercial Interior Coordination Checklist for Pune Offices, Shops and Clinics",
+      "url": "https://arshinterior.in/guides/commercial-interior-coordination-checklist-pune/",
+      "category": "commercial-interiors",
+      "locality": "Pune",
+      "scheduled_date": "2026-12-01",
+      "actual_published_date": "2026-12-02",
+      "actual_published_at": "2026-12-02T03:27:21+05:30",
       "last_processing_result": "published"
     }
   ]
