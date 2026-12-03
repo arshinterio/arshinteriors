@@ -3202,8 +3202,10 @@
       "visual_file": "assets/interior-project-estimate-checklist-pune.svg",
       "canonical_url": "https://arshinterior.in/guides/interior-project-estimate-checklist-pune/",
       "scheduled_date": "2026-12-02",
-      "status": "scheduled",
-      "last_processing_result": "scheduled"
+      "status": "published",
+      "last_processing_result": "published",
+      "actual_published_date": "2026-12-03",
+      "actual_published_at": "2026-12-03T08:38:18+05:30"
     },
     {
       "slug": "bungalow-interior-scope-planning-pune",
@@ -3914,6 +3916,6 @@
   "last_scheduled_date": "2026-11-27",
   "last_reserved_publication_date": "2026-11-27",
   "next_publication_date": "2026-10-15",
-  "last_verified_published_date": "2026-12-02",
+  "last_verified_published_date": "2026-12-03",
   "description": "Append-only publication manifest. The publisher honors each scheduled_date and publishes at most one page per Asia/Kolkata date."
 }
