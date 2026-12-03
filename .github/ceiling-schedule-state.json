@@ -1,7 +1,7 @@
 {
-  "last_published_date": "2026-12-02",
-  "last_published_slug": "commercial-interior-coordination-checklist-pune",
-  "last_published_path": "guides/commercial-interior-coordination-checklist-pune/",
+  "last_published_date": "2026-12-03",
+  "last_published_slug": "interior-project-estimate-checklist-pune",
+  "last_published_path": "guides/interior-project-estimate-checklist-pune/",
   "last_processing_result": "published",
   "published_posts": [
     {
@@ -578,6 +578,18 @@
       "scheduled_date": "2026-12-01",
       "actual_published_date": "2026-12-02",
       "actual_published_at": "2026-12-02T03:27:21+05:30",
+      "last_processing_result": "published"
+    },
+    {
+      "content_id": "interior-project-estimate-checklist-pune",
+      "slug": "interior-project-estimate-checklist-pune",
+      "title": "What to Prepare Before Requesting an Interior Project Estimate in Pune",
+      "url": "https://arshinterior.in/guides/interior-project-estimate-checklist-pune/",
+      "category": "project-estimate",
+      "locality": "Pune",
+      "scheduled_date": "2026-12-02",
+      "actual_published_date": "2026-12-03",
+      "actual_published_at": "2026-12-03T08:38:18+05:30",
       "last_processing_result": "published"
     }
   ]
