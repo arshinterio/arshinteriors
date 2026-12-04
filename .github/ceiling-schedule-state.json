@@ -1,7 +1,7 @@
 {
-  "last_published_date": "2026-12-03",
-  "last_published_slug": "interior-project-estimate-checklist-pune",
-  "last_published_path": "guides/interior-project-estimate-checklist-pune/",
+  "last_published_date": "2026-12-04",
+  "last_published_slug": "bungalow-interior-scope-planning-pune",
+  "last_published_path": "guides/bungalow-interior-scope-planning-pune/",
   "last_processing_result": "published",
   "published_posts": [
     {
@@ -590,6 +590,18 @@
       "scheduled_date": "2026-12-02",
       "actual_published_date": "2026-12-03",
       "actual_published_at": "2026-12-03T08:38:18+05:30",
+      "last_processing_result": "published"
+    },
+    {
+      "content_id": "bungalow-interior-scope-planning-pune",
+      "slug": "bungalow-interior-scope-planning-pune",
+      "title": "Bungalow Interior Planning in Pune: Set the Scope Room by Room",
+      "url": "https://arshinterior.in/guides/bungalow-interior-scope-planning-pune/",
+      "category": "complete-interiors",
+      "locality": "Pune",
+      "scheduled_date": "2026-12-03",
+      "actual_published_date": "2026-12-04",
+      "actual_published_at": "2026-12-04T10:18:46+05:30",
       "last_processing_result": "published"
     }
   ]
