@@ -20,7 +20,7 @@
     <!-- 3. Services Overview Page -->
     <url>
         <loc>https://arshinterior.in/services/</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-12-20</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -112,7 +112,7 @@
 <!-- Planning Guides Index -->
     <url>
         <loc>https://arshinterior.in/guides/</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-12-20</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>
     </url>
@@ -132,7 +132,7 @@
     </url>
                                                                                                                                                                 <url>
         <loc>https://arshinterior.in/ceiling-services-pune/</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-20</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -501,5 +501,24 @@
         <lastmod>2026-12-04</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
+    </url>
+    <!-- Remaining distinct ceiling keyword topics -->
+    <url>
+        <loc>https://arshinterior.in/guides/false-ceiling-cost-per-sq-ft-pune/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://arshinterior.in/grid-ceiling-in-pune/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://arshinterior.in/gypsum-partitions-in-pune/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
 </urlset>
